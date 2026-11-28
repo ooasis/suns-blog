@@ -6,7 +6,7 @@ const siteMetadata = {
   description: 'A blog for sun family',
   language: 'en-us',
   theme: 'system', // system, dark or light
-  siteUrl: 'https://suns-online.com',
+  siteUrl: 'https://blog.suns-online.com',
   siteRepo: 'https://github.com/ooasis/suns-blog/tree/main',
   siteLogo: `${process.env.BASE_PATH || ''}/static/images/logo.png`,
   socialBanner: `${process.env.BASE_PATH || ''}/static/images/twitter-card.png`,
